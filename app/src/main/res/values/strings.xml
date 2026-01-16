@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">King Bolola</string>
+    <string name="title_activity_main">King Bolola</string>
+    <string name="package_name">com.kingbolola.app</string>
+    <string name="custom_url_scheme">com.kingbolola.app</string>
+</resources>
